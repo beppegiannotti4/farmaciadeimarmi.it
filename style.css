@@ -170,14 +170,19 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
 .orari .segnaposto { background: rgba(255, 246, 214, .16); color: #ffe9a3; }
 .nota-orari { font-size: 15px !important; margin-top: 20px !important; }
 
-/* Acquisti online */
-.online { background: var(--verde-tenue); }
-.online .contenitore {
-  display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between;
-  padding-top: 56px; padding-bottom: 56px;
+/* Promozioni in farmacia */
+.promozioni { background: var(--verde-tenue); }
+.griglia-promo { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.promo {
+  background: var(--bianco); border-radius: var(--raggio); padding: 28px;
+  display: flex; flex-direction: column; gap: 10px; border: 1px solid #cfe6d1;
 }
-.online h2 { font-size: clamp(30px, 3.4vw, 40px); }
-.online p { margin: 10px 0 0; color: var(--testo-2); max-width: 620px; }
+.promo-date {
+  margin: 0; align-self: flex-start; font-size: 13px; font-weight: 600; letter-spacing: .02em;
+  color: var(--verde-testo); background: var(--verde-tenue); padding: 4px 12px; border-radius: 999px;
+}
+.promo p { margin: 0; color: var(--testo-2); font-size: 16px; }
+.nota-promo { margin: 24px 0 0; font-size: 14px; color: var(--testo-2); }
 
 /* Chi siamo */
 .chi-siamo .contenitore { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }

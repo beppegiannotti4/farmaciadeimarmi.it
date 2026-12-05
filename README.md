@@ -4,7 +4,7 @@ Sito vetrina della Farmacia dei Marmi (Massa). Pagine HTML statiche con un solo 
 
 ## File
 
-- `index.html`: home con servizi, orari e turni, acquisti online (FarmaciaForYou), chi siamo, contatti
+- `index.html`: home con servizi, orari e turni, promozioni in farmacia, chi siamo, contatti
 - `privacy.html`: informativa privacy e cookie (il sito non usa cookie)
 - `404.html`: pagina "non trovata"
 - `style.css`: tutti gli stili; colori del logo in cima al file
@@ -20,4 +20,7 @@ Tutto ciò che manca è evidenziato in giallo sul sito e scritto tra parentesi q
 - numero WhatsApp
 - breve storia, numero di farmacisti, anno di apertura
 - foto della farmacia, del team e dell'ingresso
-- conferma del link a FarmaciaForYou
+
+## Aggiornare le promozioni
+
+In `index.html`, sezione `id="promozioni"`: ogni promozione è un blocco `<article class="promo">`. Dentro la sezione c'è un modello da copiare. Le promozioni scadute vanno cancellate.
