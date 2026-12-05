@@ -24,3 +24,7 @@ Tutto ciò che manca è evidenziato in giallo sul sito e scritto tra parentesi q
 ## Aggiornare le promozioni
 
 In `index.html`, sezione `id="promozioni"`: ogni promozione è un blocco `<article class="promo">`. Dentro la sezione c'è un modello da copiare. Le promozioni scadute vanno cancellate.
+
+## Turni
+
+`turni.js` contiene i turni del Comune di Massa (dal calendario ufficiale fino al 13/01/2028; manca il 07/11/2027 nel PDF) e mostra in automatico i turni di oggi e i prossimi della farmacia. `turni-farmacie-massa.pdf` è il calendario completo. Con un nuovo calendario vanno rigenerati i dati.

@@ -286,3 +286,20 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
   .hero-testo { justify-content: flex-start; padding: 40px 24px 48px; }
   .apuane-testo { padding-top: 72px; padding-bottom: 72px; }
 }
+
+/* Turni */
+.turni { margin-top: 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.turni .bottone { margin-top: 8px; }
+.turni-oggi { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.turni-etichetta { margin: 0 !important; font-size: 14px !important; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--verde) !important; }
+.turno { display: grid; grid-template-columns: 76px 1fr; gap: 2px 12px; padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,.08); }
+.turno strong { font-weight: 600; color: #fff; }
+.turno strong em { font-style: normal; color: var(--verde); font-weight: 600; }
+.turno span:last-child { grid-column: 2; color: #cfdbe8; font-size: 15px; }
+.turno-zona { grid-row: span 2; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #9fb4ca; padding-top: 3px; }
+.turno-noi { background: rgba(89,189,94,.18); box-shadow: inset 0 0 0 1px rgba(89,189,94,.6); }
+.turni-titolo { margin: 18px 0 0; font-size: 17px; color: #fff; }
+.turni-lista { list-style: none; margin: 0; padding: 0; width: 100%; }
+.turni-lista li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.18); color: #e3ebf4; font-size: 16px; }
+.turni-lista li span:first-child::first-letter { text-transform: uppercase; }
+.turni-lista li span:last-child { color: #cfdbe8; white-space: nowrap; }

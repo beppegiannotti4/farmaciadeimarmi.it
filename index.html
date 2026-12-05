@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -155,8 +155,13 @@
   <div class="contenitore">
     <div class="colonna">
       <h2>Orari e turni</h2>
-      <p>Fuori orario trovi sempre una farmacia aperta: consulta i turni delle farmacie della provincia di Massa-Carrara.</p>
-      <a class="bottone bottone-chiaro" href="#" data-da-completare="link turni">Farmacie di turno <span class="segnaposto">[LINK]</span></a>
+      <p>Fuori orario trovi sempre una farmacia aperta: ecco le farmacie di turno nel Comune di Massa, nel centro e alla Marina.</p>
+      <div class="turni" aria-live="polite">
+        <div id="turni-oggi" class="turni-oggi"><p class="turni-etichetta">Per vedere il turno di oggi consulta il calendario completo.</p></div>
+        <h3 class="turni-titolo">I nostri prossimi turni</h3>
+        <ul id="turni-prossimi" class="turni-lista"></ul>
+        <a class="bottone bottone-chiaro" href="turni-farmacie-massa.pdf">Calendario completo dei turni (PDF)</a>
+      </div>
     </div>
     <div class="colonna-tabella">
       <table class="tabella-orari">
@@ -261,5 +266,6 @@
     </ul>
   </div>
 </footer>
+<script src="turni.js" defer></script>
 </body>
 </html>
