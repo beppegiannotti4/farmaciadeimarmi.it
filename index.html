@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -230,6 +230,17 @@
         </article>
         Quando una promozione scade, cancella il suo blocco <article>.
       -->
+      <article class="promo promo-banner rivela" data-fino="2026-12-31">
+        <picture>
+          <source srcset="img/promo-bionike-beauty-level-up.webp" type="image/webp">
+          <img src="img/promo-bionike-beauty-level-up.jpg" width="850" height="315" alt="BioNike Beauty Level up: promo 1+1 sul make up, valida dal 1° ottobre al 31 dicembre" loading="lazy" decoding="async">
+        </picture>
+        <div class="promo-corpo">
+          <p class="promo-date">Fino al 31 dicembre</p>
+          <h3>BioNike Beauty Level up: make up 1+1</h3>
+          <p>Scegli due prodotti make up BioNike: il meno caro è incluso.</p>
+        </div>
+      </article>
       <article class="promo rivela">
         <p class="promo-date">Sempre attivo</p>
         <h3>Raccogli punti PAYBACK</h3>
@@ -312,5 +323,13 @@
 })();
 </script>
 <script src="turni.js" defer></script>
+<script>
+/* Nasconde da sole le promozioni scadute: basta indicare data-fino="AAAA-MM-GG" sul blocco <article>. */
+(function(){
+  var o=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Rome'}));
+  var oggi=o.getFullYear()+'-'+String(o.getMonth()+1).padStart(2,'0')+'-'+String(o.getDate()).padStart(2,'0');
+  document.querySelectorAll('[data-fino]').forEach(function(el){ if(el.getAttribute('data-fino')<oggi) el.remove(); });
+})();
+</script>
 </body>
 </html>

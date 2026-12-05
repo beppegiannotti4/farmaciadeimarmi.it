@@ -322,3 +322,8 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
   .servizio-largo .servizio-corpo { padding: 0 26px 28px; }
   .servizio-largo .servizio-corpo .icona { margin-top: -26px; box-shadow: 0 0 0 4px #fff; }
 }
+
+.promo-banner { grid-column: 1 / -1; padding: 0; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); align-items: center; gap: 0; }
+.promo-banner img { width: 100%; height: auto; display: block; }
+.promo-banner .promo-corpo { padding: 24px 28px; display: flex; flex-direction: column; gap: 10px; }
+@media (max-width: 760px) { .promo-banner { grid-template-columns: 1fr; } }
