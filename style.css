@@ -106,8 +106,8 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
 }
 .marchio { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .marchio { gap: 16px; }
-.marchio img.croce { width: 60px; height: auto; }
-.marchio img.scritta { width: 300px; height: auto; }
+.marchio img.croce { width: 68px; height: auto; }
+.marchio img.scritta { width: 350px; height: auto; }
 .menu ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .menu a { color: var(--testo); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 0; display: inline-block; }
 .menu a:hover { color: var(--blu); }
@@ -224,7 +224,7 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
 
 @media (max-width: 1200px) and (min-width: 721px) {
   .marchio img.croce { width: 50px; }
-  .marchio img.scritta { width: 240px; }
+  .marchio img.scritta { width: 275px; }
   .menu ul { gap: 4px 16px; }
 }
 
@@ -232,7 +232,7 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
   body { font-size: 16px; }
   .testata .contenitore { justify-content: center; }
   .marchio img.croce { width: 48px; }
-  .marchio img.scritta { width: 230px; }
+  .marchio img.scritta { width: 262px; }
   .menu ul { justify-content: center; }
   .apertura { padding: 40px 0 48px; }
   .apertura .immagine .foto-segnaposto, .foto-segnaposto { min-height: 240px; }
