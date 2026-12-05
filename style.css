@@ -118,6 +118,7 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
 .apertura .testo { flex: 1 1 480px; min-width: 0; }
 .apertura .immagine { flex: 1 1 420px; min-width: 0; }
 .apertura .immagine .foto-segnaposto { min-height: 440px; }
+.apertura .foto { width: 100%; height: 440px; object-fit: cover; object-position: 60% 80%; border-radius: 24px; }
 .occhiello {
   margin: 0 0 16px; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
   color: var(--verde-testo);
@@ -227,6 +228,7 @@ h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
   .menu ul { justify-content: center; }
   .apertura { padding: 40px 0 48px; }
   .apertura .immagine .foto-segnaposto, .foto-segnaposto { min-height: 240px; }
+  .apertura .foto { height: 300px; }
   .sezione { padding: 64px 0; }
   .contatti dl { grid-template-columns: 1fr; gap: 0; }
   .contatti dd { margin-bottom: 10px; }
