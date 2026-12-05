@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,37 +75,37 @@
 
 <main id="contenuto">
 
-<section class="apertura" id="top">
-  <div class="contenitore">
-    <div class="testo">
+<section class="hero" id="top">
+  <div class="hero-testo">
+    <div class="hero-interno">
       <p class="occhiello">Massa · Via Massa Avenza 38C</p>
       <h1>La tua farmacia di fiducia, tra il mare e le Apuane.</h1>
       <p class="sottotitolo">Consiglio professionale, prenotazioni CUP, test rapidi, vaccinazioni e preparazioni galeniche su misura. Siamo qui per te ogni giorno.</p>
       <div class="azioni">
-        <a class="bottone bottone-blu" href="#servizi">Scopri i servizi</a>
-        <a class="bottone bottone-bordo" href="#contatti">Come raggiungerci</a>
+        <a class="bottone bottone-verde" href="#servizi">Scopri i servizi</a>
+        <a class="bottone bottone-chiaro-bordo" href="#contatti">Come raggiungerci</a>
       </div>
     </div>
-    <div class="immagine">
-      <picture>
-        <source srcset="img/esterno.webp" type="image/webp">
-        <img class="foto" src="img/esterno.jpg" width="770" height="670" alt="L'esterno della Farmacia dei Marmi al tramonto, con l'insegna verde e i pini sullo sfondo">
-      </picture>
-    </div>
+  </div>
+  <div class="hero-foto">
+    <picture>
+      <source srcset="img/esterno.webp" type="image/webp">
+      <img src="img/esterno.jpg" width="770" height="670" alt="L'esterno della Farmacia dei Marmi al tramonto, con l'insegna verde e i pini sullo sfondo">
+    </picture>
   </div>
 </section>
 
 <section class="barra-info" aria-label="Informazioni rapide">
   <div class="contenitore">
-    <div class="info">
+    <div class="info rivela">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
       <div><strong>Orari di apertura</strong><span>Lun–Ven 8:30–19:30 · Sab 8:30–12:30 e 15:30–19:30</span></div>
     </div>
-    <div class="info">
+    <div class="info rivela">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
       <div><strong>Via Massa Avenza 38C</strong><span>Centro Direzionale Est West, 54100 Massa (MS)</span></div>
     </div>
-    <div class="info">
+    <div class="info rivela">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
       <div><strong>Farmacie di turno</strong><span><a href="#orari">Consulta il calendario</a></span></div>
     </div>
@@ -117,37 +117,72 @@
     <h2>I nostri servizi</h2>
     <p class="intro">Molto più di un banco: un presidio sanitario sotto casa, con farmacisti pronti ad ascoltarti.</p>
     <div class="griglia-servizi">
-      <article class="servizio">
+      <article class="servizio servizio-foto servizio-largo rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1710580889701-9fa8f2cd5927?w=900&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1710580889701-9fa8f2cd5927?w=1800&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="900" height="400" alt="Primo piano della pelle" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
+        <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><circle cx="11" cy="11" r="2"/></svg></div>
+        <h3>Teledermatologia <span class="nuovo">Novità</span></h3>
+        <p>Un neo sospetto, una macchia sulla pelle o un controllo di pelle, capelli e cuoio capelluto: lo esaminiamo con un dermatoscopio digitale e un dermatologo valuta le immagini, con referto in 24 ore. Telefonaci allo <a href="tel:+3905851980404">0585 1980404</a> per costi e informazioni.</p>
+        </div>
+      </article>
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1700832082200-af7deeb63d9b?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1700832082200-af7deeb63d9b?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Stetoscopio e misuratore di pressione su un telo bianco" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14l2.5 2.5L16 12"/></svg></div>
         <h3>Prenotazioni CUP</h3>
         <p>Prenota visite ed esami del Servizio Sanitario Regionale direttamente al banco, senza code al telefono.</p>
+      </div>
       </article>
-      <article class="servizio">
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Misurazione della pressione con un apparecchio digitale" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></div>
         <h3>Test e autoanalisi</h3>
         <p>Glicemia, colesterolo, trigliceridi e test rapidi per i virus respiratori, compreso l'RSV: risultati in circa 15 minuti, in area riservata.</p>
+      </div>
       </article>
-      <article class="servizio">
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1578308175085-444a1fbea0fe?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1578308175085-444a1fbea0fe?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Siringa e flaconcino per la vaccinazione" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9l-8.7 8.7a2 2 0 0 1-2.8 0l-1.2-1.2a2 2 0 0 1 0-2.8L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></div>
         <h3>Vaccinazioni</h3>
         <p>Vaccino antinfluenzale e altre vaccinazioni in farmacia, somministrate da farmacisti abilitati.</p>
+      </div>
       </article>
-      <article class="servizio">
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1492552296703-4ec0a2fb3715?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1492552296703-4ec0a2fb3715?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Mortaio in ceramica con erbe e semi" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7 15h10"/></svg></div>
         <h3>Preparazioni galeniche</h3>
         <p>Preparati magistrali su prescrizione medica, allestiti nel nostro laboratorio secondo le Norme di Buona Preparazione.</p>
+      </div>
       </article>
-      <article class="servizio">
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1576426863848-c21f53c60b19?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1576426863848-c21f53c60b19?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Flacone di siero viso con contagocce" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
         <h3>Dermocosmesi</h3>
         <p>Consulenza personalizzata per la cura della pelle, con linee professionali scelte dai nostri farmacisti.</p>
+      </div>
       </article>
-      <article class="servizio">
+      <article class="servizio servizio-foto rivela">
+        <div class="servizio-img"><img src="https://images.unsplash.com/photo-1630094539386-280edfb5d46a?w=640&amp;h=400&amp;fit=crop&amp;q=70&amp;auto=format" srcset="https://images.unsplash.com/photo-1630094539386-280edfb5d46a?w=1280&amp;h=800&amp;fit=crop&amp;q=60&amp;auto=format 2x" width="640" height="400" alt="Confezioni di medicinali sul banco della farmacia" loading="lazy" decoding="async"></div>
+        <div class="servizio-corpo">
         <div class="icona"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div>
         <h3>Consiglio del farmacista</h3>
         <p>Ascolto, orientamento sui farmaci da banco e aiuto nella gestione quotidiana delle terapie.</p>
+      </div>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="apuane" aria-labelledby="titolo-apuane">
+  <img class="apuane-sfondo" src="https://images.unsplash.com/photo-1625154884122-c4b3b7434b1b?w=1600&amp;h=700&amp;fit=crop&amp;q=65&amp;auto=format" width="1600" height="700" alt="" loading="lazy" decoding="async">
+  <div class="contenitore apuane-testo rivela">
+    <h2 id="titolo-apuane">Nella terra del marmo</h2>
+    <p>Una farmacia di quartiere a Massa, al Centro Direzionale Est West, a pochi minuti dal mare e ai piedi delle Apuane.</p>
+    <a class="bottone bottone-chiaro" href="https://www.google.com/maps/search/?api=1&amp;query=Farmacia+dei+Marmi+Via+Massa+Avenza+38+Massa" rel="noopener">Apri la mappa</a>
   </div>
 </section>
 
@@ -188,24 +223,24 @@
     <div class="griglia-promo">
       <!--
         PER AGGIUNGERE UNA PROMOZIONE copia questo blocco, togli i segni di commento e cambia i testi:
-        <article class="promo">
+        <article class="promo rivela">
           <p class="promo-date">Dal 1 al 15 gennaio</p>
           <h3>Titolo della promozione</h3>
           <p>Breve descrizione: prodotti inclusi, sconto, condizioni.</p>
         </article>
         Quando una promozione scade, cancella il suo blocco <article>.
       -->
-      <article class="promo">
+      <article class="promo rivela">
         <p class="promo-date">Sempre attivo</p>
         <h3>Raccogli punti PAYBACK</h3>
         <p>Aderiamo al circuito PAYBACK: mostra la tua carta o l'app alla cassa e accumula punti sui prodotti che aderiscono all'iniziativa.</p>
       </article>
-      <article class="promo">
+      <article class="promo rivela">
         <p class="promo-date">Novità</p>
         <h3>Dolomia Wild Bee Miracle</h3>
         <p>La nuova linea al miele di ape nera alpina: latte detergente, siero e crema viso. Passa a provarla e a scoprire quella più adatta alla tua pelle.</p>
       </article>
-      <article class="promo">
+      <article class="promo rivela">
         <p class="promo-date">Da novembre a marzo</p>
         <h3>Test RSV in 15 minuti</h3>
         <p>Test per il virus respiratorio sinciziale, con attestato da portare al medico o al pediatra. Prenota allo <a href="tel:+3905851980404">0585 1980404</a>.</p>
@@ -266,6 +301,15 @@
     </ul>
   </div>
 </footer>
+<script>
+(function(){
+  var els=document.querySelectorAll('.rivela');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+  document.documentElement.classList.add('anima');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el,i){el.style.transitionDelay=(i%3)*80+'ms';io.observe(el);});
+})();
+</script>
 <script src="turni.js" defer></script>
 </body>
 </html>

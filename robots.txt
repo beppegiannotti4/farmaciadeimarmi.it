@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /anteprima/
 Sitemap: https://farmaciadeimarmi.it/sitemap.xml
