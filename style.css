@@ -1,0 +1,242 @@
+/* Farmacia dei Marmi — un solo foglio di stile per tutto il sito.
+   Colori presi dal logo: blu #003D7A e verde #59BD5E, su bianco marmo. */
+
+:root {
+  --blu: #003d7a;
+  --blu-scuro: #012a54;
+  --blu-tenue: #e8eef6;
+  --verde: #59bd5e;
+  --verde-testo: #2b7a31;
+  --verde-tenue: #e9f5ea;
+  --marmo: #f6f7f5;
+  --bianco: #ffffff;
+  --linea: #e1e4e2;
+  --testo: #15202c;
+  --testo-2: #4a5561;
+  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --raggio: 20px;
+  --larghezza: 1200px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--testo);
+  background: var(--marmo);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--blu); text-underline-offset: 3px; }
+a:hover { color: var(--blu-scuro); }
+
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 3px; border-radius: 6px; }
+
+h1, h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+h1 { font-size: clamp(42px, 6vw, 72px); }
+h2 { font-size: clamp(36px, 4.4vw, 52px); }
+h3 { font-size: 20px; font-weight: 600; margin: 0; line-height: 1.3; }
+
+.contenitore { max-width: var(--larghezza); margin: 0 auto; padding: 0 24px; }
+
+.salta {
+  position: absolute; left: -9999px; top: 8px;
+  background: var(--blu); color: var(--bianco); padding: 10px 16px; border-radius: 8px; z-index: 100;
+}
+.salta:focus { left: 8px; }
+
+/* Segnaposto: tutto ciò che va ancora completato è evidenziato così */
+.segnaposto {
+  background: #fff6d6;
+  color: #6b5200;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-style: normal;
+}
+.foto-segnaposto {
+  border-radius: 24px;
+  background: #e9ebe8;
+  border: 1.5px dashed #aab1ad;
+  display: flex; align-items: center; justify-content: center;
+  color: #59625d; font-size: 15px; text-align: center; padding: 24px;
+  min-height: 360px;
+}
+
+/* Bottoni */
+.bottone {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 24px;
+  border-radius: 999px;
+  font-weight: 600; font-size: 16px; text-decoration: none;
+  border: 1.5px solid transparent;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.bottone-blu { background: var(--blu); color: var(--bianco); }
+.bottone-blu:hover { background: var(--blu-scuro); color: var(--bianco); }
+.bottone-bordo { border-color: var(--blu); color: var(--blu); background: transparent; }
+.bottone-bordo:hover { background: var(--blu); color: var(--bianco); }
+.bottone-chiaro { background: var(--bianco); color: var(--blu); }
+.bottone-chiaro:hover { background: var(--verde-tenue); color: var(--blu-scuro); }
+.bottone svg { flex: none; }
+
+/* Intestazione */
+.testata {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255, 255, 255, .96);
+  backdrop-filter: saturate(1.4) blur(8px);
+  border-bottom: 1px solid var(--linea);
+}
+.testata .contenitore {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px 24px; padding-top: 14px; padding-bottom: 14px;
+}
+.marchio { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.marchio img.croce { width: 40px; height: auto; }
+.marchio img.scritta { width: 190px; height: auto; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.menu a { color: var(--testo); text-decoration: none; font-weight: 500; font-size: 15px; padding: 8px 0; display: inline-block; }
+.menu a:hover { color: var(--blu); }
+.testata .bottone { min-height: 44px; font-size: 15px; padding: 0 18px; }
+
+/* Apertura */
+.apertura { padding: 72px 0 64px; }
+.apertura .contenitore { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.apertura .testo { flex: 1 1 480px; min-width: 0; }
+.apertura .immagine { flex: 1 1 420px; min-width: 0; }
+.apertura .immagine .foto-segnaposto { min-height: 440px; }
+.occhiello {
+  margin: 0 0 16px; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--verde-testo);
+}
+.apertura .sottotitolo { margin: 24px 0 0; font-size: 19px; color: var(--testo-2); max-width: 560px; }
+.azioni { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+
+/* Barra informazioni */
+.barra-info { background: var(--bianco); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+.barra-info .contenitore {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;
+  padding-top: 28px; padding-bottom: 28px;
+}
+.info { display: flex; gap: 14px; align-items: flex-start; }
+.info svg { flex: none; color: var(--blu); }
+.info strong { display: block; font-weight: 600; }
+.info span { color: var(--testo-2); font-size: 15px; }
+
+/* Sezioni */
+.sezione { padding: 88px 0; }
+.sezione .intro { margin: 12px 0 40px; font-size: 18px; color: var(--testo-2); max-width: 640px; }
+
+/* Servizi */
+.griglia-servizi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 960px) { .griglia-servizi { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .griglia-servizi { grid-template-columns: 1fr; } }
+.servizio {
+  background: var(--bianco); border: 1px solid var(--linea); border-radius: var(--raggio);
+  padding: 28px; display: flex; flex-direction: column; gap: 12px;
+}
+.servizio .icona {
+  width: 52px; height: 52px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--blu-tenue); color: var(--blu);
+}
+.servizio:nth-child(even) .icona { background: var(--verde-tenue); color: var(--verde-testo); }
+.servizio p { margin: 0; font-size: 16px; color: var(--testo-2); }
+
+/* Orari e turni */
+.orari { background: var(--blu); color: #f2f6fa; }
+.orari .contenitore { display: flex; flex-wrap: wrap; gap: 48px; }
+.orari .colonna { flex: 1 1 380px; min-width: 0; }
+.orari .colonna-tabella { flex: 1 1 480px; min-width: 0; }
+.orari p { color: #cfdbe8; font-size: 18px; margin: 16px 0 0; }
+.orari .bottone { margin-top: 28px; }
+.tabella-orari { width: 100%; border-collapse: collapse; font-size: 17px; }
+.tabella-orari th, .tabella-orari td { padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, .18); }
+.tabella-orari th { text-align: left; font-weight: 500; }
+.tabella-orari td { text-align: right; color: #cfdbe8; }
+.orari .segnaposto { background: rgba(255, 246, 214, .16); color: #ffe9a3; }
+.nota-orari { font-size: 15px !important; margin-top: 20px !important; }
+
+/* Acquisti online */
+.online { background: var(--verde-tenue); }
+.online .contenitore {
+  display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between;
+  padding-top: 56px; padding-bottom: 56px;
+}
+.online h2 { font-size: clamp(30px, 3.4vw, 40px); }
+.online p { margin: 10px 0 0; color: var(--testo-2); max-width: 620px; }
+
+/* Chi siamo */
+.chi-siamo .contenitore { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.chi-siamo .immagine { flex: 1 1 420px; min-width: 0; }
+.chi-siamo .testo { flex: 1 1 480px; min-width: 0; }
+.chi-siamo .testo p { font-size: 18px; color: var(--testo-2); margin: 20px 0 0; }
+.numeri { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 32px; }
+.numeri .valore { font-family: var(--serif); font-size: 40px; line-height: 1.1; color: var(--blu); }
+.numeri .etichetta { font-size: 15px; color: var(--testo-2); }
+
+/* Contatti */
+.contatti { background: var(--bianco); border-top: 1px solid var(--linea); }
+.contatti .contenitore { display: flex; flex-wrap: wrap; gap: 48px; }
+.contatti .colonna { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+.contatti .mappa { flex: 1 1 520px; min-width: 0; }
+.contatti address { font-style: normal; font-size: 18px; }
+.contatti dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 18px; }
+.contatti dt { color: var(--testo-2); }
+.contatti dd { margin: 0; overflow-wrap: anywhere; }
+
+/* Piede */
+.piede { background: var(--blu-scuro); color: #c6d3e1; font-size: 14px; }
+.piede .contenitore {
+  display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: center;
+  padding-top: 36px; padding-bottom: 36px;
+}
+.piede a { color: #ffffff; }
+.piede ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+/* Pagine di testo (privacy, 404) */
+.pagina { padding: 64px 0 88px; }
+.pagina .contenitore { max-width: 760px; }
+.pagina h1 { font-size: clamp(40px, 5vw, 56px); margin-bottom: 16px; }
+.pagina h2 { font-size: 30px; margin: 40px 0 8px; }
+.pagina p, .pagina li { color: var(--testo-2); }
+.indietro { display: inline-block; margin-bottom: 24px; font-weight: 500; }
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .testata .contenitore { justify-content: center; }
+  .marchio img.scritta { width: 160px; }
+  .menu ul { justify-content: center; }
+  .apertura { padding: 40px 0 48px; }
+  .apertura .immagine .foto-segnaposto, .foto-segnaposto { min-height: 240px; }
+  .sezione { padding: 64px 0; }
+  .contatti dl { grid-template-columns: 1fr; gap: 0; }
+  .contatti dd { margin-bottom: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+.nascosto {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+@media (max-width: 720px) {
+  .testata { position: static; }
+}
